@@ -101,4 +101,16 @@ Observations: Le diagramme m'a permis de mieux visualiser le fonctionnement de n
 Apprentissages: J'ai appris à organiser et à représenter visuellement la logique 
 de fonctionnement de notre système, de l'entrée des données jusqu'aux résultats.
 
+--------------------------------------------------------------------------------------
+Semaine 7 - 3 décembre
+------------------------
+Contribution: Création du diagramme de type flowchart pour représenter le fonctionnement du projet Jellyfish.
+
+Expérimentations: Réfléchir à la séquence des opérations et à la façon de représenter les interactions entre les différentes composantes du système.
+
+Observations: Le diagramme m'a permis de mieux visualiser le fonctionnement de notre projet et les différentes étapes nécessaires à son fonctionnement.
+
+Apprentissages: J'ai appris à organiser et à représenter visuellement la logique 
+de fonctionnement de notre système, de l'entrée des données jusqu'aux résultats.
+
 
