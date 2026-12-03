@@ -98,19 +98,17 @@ Expérimentations: Réfléchir à la séquence des opérations et à la façon d
 
 Observations: Le diagramme m'a permis de mieux visualiser le fonctionnement de notre projet et les différentes étapes nécessaires à son fonctionnement.
 
-Apprentissages: J'ai appris à organiser et à représenter visuellement la logique 
-de fonctionnement de notre système, de l'entrée des données jusqu'aux résultats.
+Apprentissages: J'ai appris à organiser et à représenter visuellement la logique de fonctionnement de notre système, de l'entrée des données jusqu'aux résultats.
 
 --------------------------------------------------------------------------------------
 Semaine 7 - 3 décembre
 ------------------------
-Contribution: Création du diagramme de type flowchart pour représenter le fonctionnement du projet Jellyfish.
+Contribution: J'ai contribué à la mise à jour du journal de bord, notamment en ajoutant des images des différentes étapes du projet et les noms des membres de l'équipe qui étaient responsables de chacune d'elles.
 
-Expérimentations: Réfléchir à la séquence des opérations et à la façon de représenter les interactions entre les différentes composantes du système.
+Expérimentations: J'ai travaillé sur l'organisation des images et du contenu afin de rendre le journal de bord plus clair et facile à consulter.
 
-Observations: Le diagramme m'a permis de mieux visualiser le fonctionnement de notre projet et les différentes étapes nécessaires à son fonctionnement.
+Observations: J'ai remarqué que les images permettent de mieux comprendre les différentes étapes du projet et de voir plus facilement son évolution.
 
-Apprentissages: J'ai appris à organiser et à représenter visuellement la logique 
-de fonctionnement de notre système, de l'entrée des données jusqu'aux résultats.
+Apprentissages: J'ai appris l'importance de bien documenter chaque étape d'un projet et de garder des traces visuelles de notre travail. J'ai aussi réalisé qu'il est important d'identifier la contribution de chaque membre pour mieux représenter le travail d'équipe.
 
 
